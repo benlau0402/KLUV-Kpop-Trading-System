@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369441004948",
+    "project_id": "kpoptradingsystem",
+    "storage_bucket": "kpoptradingsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369441004948:android:add336870e1bbb62aac381",
+        "android_client_info": {
+          "package_name": "com.kpoptradingsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAk8EH_Q86n_gbiiO_GW90A6i_RQvlE8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
